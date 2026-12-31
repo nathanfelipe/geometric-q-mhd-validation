@@ -1,0 +1,35 @@
+{
+  "background": {
+    "B0_nT": 6.620723040761891,
+    "dB_over_B0": 0.381181244857148,
+    "n0_cm3": 8.962608662367504,
+    "V0_kms": 377.23319733464916,
+    "VA0_kms": 48.23745425583611,
+    "cs_kms": 56.9242566553931,
+    "beta_p": 1.2418077191200074,
+    "beta_tot": 1.95732553147672,
+    "di_km": 76.06175627300901,
+    "d_mms_km": 15.603069349846495,
+    "div_over_curl": 0.38143552397442093,
+    "vol_eig_ratio": 0.28820798124954705
+  },
+  "mode_fractions_pct": {
+    "A_par": 66.26013528342115,
+    "A_anti": 7.79783502642237,
+    "fast_+": 5.275844619749274,
+    "fast_-": 7.027162754070377,
+    "slow_+": 6.688882111776036,
+    "slow_-": 6.950140204560792
+  },
+  "mean_theta_kB_deg": 67.45689719809731,
+  "median_theta_kB_deg": 73.09522687454022,
+  "median_sol_err_4sc": 0.18698093232996332,
+  "median_sol_err_1sc_taylor": 0.31651495188368195,
+  "max_pythagorean_rel_err": 2.9763958459336315e-09,
+  "ensemble_rA": 0.5785773258247456,
+  "single_branch_median_rA": 1.1022003798709532,
+  "pct_packets_alf_rA_lt_1": 82.67942583732058,
+  "n_compressible_ms_packets": 467,
+  "median_elsasser_leakage": 0.09118594252605257,
+  "median_Q_waveframe_leakage": 0.049559743617803506
+}
