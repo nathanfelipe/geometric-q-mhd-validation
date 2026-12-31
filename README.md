@@ -13,7 +13,7 @@ Reproducible 3D variable-density Reduced MHD simulation suite and four-spacecraf
 
 ## Contents
 
-- `code/uniturbulence/run_uniturbulence_validation.py` — Positivity-preserving ($\ell = \ln\rho$) 3D Fourier pseudo-spectral variable-density Reduced MHD solver testing Paper II Theorem 3.1 and Corollary 3.2 (pointwise Lie-derivative vorticity creation $-\frac{\eta}{4}\mathcal{L}_{\delta Q^-}\Omega^-$, opposite-sign boundary jump $\llbracket\eta\rrbracket_\Sigma = -(\zeta^2-1)/(2\zeta)$, and 3D nonlinear cascade/damping scaling $\propto (\zeta-1)/(\zeta+1)$ across $\zeta \in [1, 10]$).
+- `code/uniturbulence/run_uniturbulence_validation.py` — Positivity-preserving ($\ell = \ln\rho$) 3D Fourier pseudo-spectral variable-density Reduced MHD solver testing Paper II Theorem 3.1 and Corollary 3.2 (pointwise Lie-derivative vorticity creation $-\frac{\eta}{4}\mathcal{L}_{\delta Q^-}\Omega^-$, opposite-sign boundary jump $[\eta]_\Sigma = -(\zeta^2-1)/(2\zeta)$, and 3D nonlinear cascade/damping scaling $\propto (\zeta-1)/(\zeta+1)$ across $\zeta \in [1, 10]$).
 - `code/mms_validation/fetch_from_huggingface.py` — Downloads the `12.36 MB` MMS1–4 CDF benchmark archive (`2017-11-24 01:10:03–02:10:03 UT`, Bandyopadhyay et al. 2018, *ApJ* **866**, 81) from Hugging Face into `data/mms/`.
 - `code/mms_validation/analyze_mms_projectors.py` — Computes 4-spacecraft curlometer quality, 3D phase-differencing wavevectors $\mathbf{k}(f)$, closed-form 6-mode $\mathcal{G}_E$-orthogonal projectors, resolution of the solar-wind $r_A < 1$ paradox, and magnetosonic waveframe $\delta Q_{\phi,\perp}^\pm$ decoupling across $2{,}090$ wave packets.
 - `code/mms_validation/download_mms_event.py` — Direct NASA CDAWeb `cdasws` server-side subsetting script used to build the benchmark archive.
