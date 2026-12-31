@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use these simulation or multi-spacecraft analysis pipelines, please cite the software repository and companion preprints below."
+title: "Numerical Uniturbulence and Four-Spacecraft NASA MMS Validation for Geometric Waveframe (Q) MHD"
+type: software
+license: MIT
+repository-code: "https://github.com/nathanfelipe/geometric-q-mhd-validation"
+authors:
+  - family-names: "de Oliveira Lopes"
+    given-names: "Felipe Nathan"
+    affiliation: "KU Leuven"
+    orcid: "https://orcid.org/0000-0002-1290-2621"
+references:
+  - type: article
+    title: "Numerical and Multi-Spacecraft Observational Validation of Geometric Waveframe (Q) Magnetohydrodynamics: Uniturbulence Self-Cascade and NASA MMS Solar-Wind Diagnostics"
+    doi: "10.5281/zenodo.25846323"
+    authors:
+      - family-names: "de Oliveira Lopes"
+        given-names: "Felipe Nathan"
+  - type: article
+    title: "Differential-Geometric Formulation of Magnetohydrodynamic Waveframe (Q) Variables, Alfvén Spectral Projectors, and Surface-Wave Jump Geometry"
+    doi: "10.5281/zenodo.25823875"
+    authors:
+      - family-names: "de Oliveira Lopes"
+        given-names: "Felipe Nathan"
+  - type: article
+    title: "Applications of Geometric Waveframe (Q) Magnetohydrodynamics: Kink-Alfvén Cross-Coupling, Analytical Uniturbulence, Cylindrical Flux-Tube Curvature, and Energy-Orthogonal Spacecraft Diagnostics"
+    doi: "10.5281/zenodo.25824990"
+    authors:
+      - family-names: "de Oliveira Lopes"
+        given-names: "Felipe Nathan"
+  - type: article
+    title: "Machine-Checked Formalization of Geometric Magnetohydrodynamic Waveframe (Q) Theory in Lean 4: Architecture, Feasibility Tiers, and Verified Proofs"
+    doi: "10.5281/zenodo.25827158"
+    authors:
+      - family-names: "de Oliveira Lopes"
+        given-names: "Felipe Nathan"
